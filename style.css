@@ -1,0 +1,11 @@
+h1 {
+    color: black;
+    text-decoration-thickness: 10px;
+    font-family: sans-serif;
+    font-size: medium;
+    font-weight: bolder;
+}
+
+botton {
+    color: rgb(18, 236, 236);
+}
